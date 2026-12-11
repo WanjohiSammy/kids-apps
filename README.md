@@ -2,7 +2,7 @@
 
 This folder is a ready-made website: one page per app, with its privacy policy.
 
-## Put it online (5 minutes)
+## Put it online
 1. On GitHub, create a **public** repository named **kids-apps**.
 2. Upload everything in this folder (including the hidden `.nojekyll` file) to the repository root.
 3. Repository → Settings → **Pages** → Source: *Deploy from a branch* → Branch: `main`, folder `/ (root)` → Save.
@@ -19,7 +19,3 @@ This folder is a ready-made website: one page per app, with its privacy policy.
 - Pencil Path: https://wanjohisammy.github.io/kids-apps/pencil-path/privacy.html
 - Little Thinkers: https://wanjohisammy.github.io/kids-apps/little-thinkers/privacy.html
 - Spark Lab: https://wanjohisammy.github.io/kids-apps/spark-lab/privacy.html
-
-## Before you upload
-- If your GitHub username isn't `wanjohisammy`, or you use another repository name, the links change to `https://<username>.github.io/<repository>/…`.
-- The "Get it on Google Play" buttons work once each app is published.
