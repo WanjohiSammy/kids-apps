@@ -16,6 +16,7 @@ This folder is a ready-made website: one page per app, with its privacy policy.
 - Tally Trek: https://wanjohisammy.github.io/kids-apps/tally-trek/privacy.html
 - Coin Corner: https://wanjohisammy.github.io/kids-apps/coin-corner/privacy.html
 - Twig & Tweet: https://wanjohisammy.github.io/kids-apps/twig-tweet/privacy.html
+- Pencil Path: https://wanjohisammy.github.io/kids-apps/pencil-path/privacy.html
 - Little Thinkers: https://wanjohisammy.github.io/kids-apps/little-thinkers/privacy.html
 - Spark Lab: https://wanjohisammy.github.io/kids-apps/spark-lab/privacy.html
 
