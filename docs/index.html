@@ -1,13 +1,128 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Learning apps for children</title>
-<style>
- body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #FFF8EC; color: #2B2A33; }
- header { text-align: center; padding: 32px 16px 8px; } main { max-width: 960px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
- .app { display: grid; grid-template-columns: 72px 1fr; grid-template-rows: auto auto auto; column-gap: 12px; padding: 14px; border-radius: 18px; background: #fff; text-decoration: none; color: inherit; border-bottom: 5px solid var(--c); }
- .app img { grid-row: span 3; width: 72px; height: 72px; border-radius: 16px; } .app b { font-size: 18px; } .app span { font-size: 14px; opacity: .8; } .app small { color: var(--c); font-weight: 700; }
- footer { text-align: center; padding: 24px; font-size: 14px; opacity: .8; }
- @media (prefers-color-scheme: dark) { body { background: #17171d; color: #eee; } .app { background: #22222b; } }
-</style></head>
-<body><header><h1>Learning apps for children</h1><p>Offline, no ads, no data collected. Ages 3 to 12.</p></header>
-<main><a class="app" href="maze-quest/" style="--c:#2E7D4F"><img src="maze-quest/icon.png" alt=""><b>Maze Quest</b><span>Mazes and brain games on a treasure map</span><small><span class="lk">Privacy</span></small></a><a class="app" href="draw-along/" style="--c:#E2557A"><img src="draw-along/icon.png" alt=""><b>Draw Along</b><span>Learn to draw, one easy step at a time</span><small><span class="lk">Privacy</span></small></a><a class="app" href="tiny-hands/" style="--c:#13A89A"><img src="tiny-hands/icon.png" alt=""><b>Tiny Hands</b><span>Pop, paint and play: sensory games for little hands</span><small><span class="lk">Privacy</span></small></a><a class="app" href="tick-tock/" style="--c:#3D6AE0"><img src="tick-tock/icon.png" alt=""><b>Tick Tock</b><span>Telling the time, made easy</span><small><span class="lk">Privacy</span></small></a><a class="app" href="tally-trek/" style="--c:#E2611B"><img src="tally-trek/icon.png" alt=""><b>Tally Trek</b><span>A maths adventure across the savanna</span><small><span class="lk">Privacy</span></small></a><a class="app" href="coin-corner/" style="--c:#D9363E"><img src="coin-corner/icon.png" alt=""><b>Coin Corner</b><span>Run your own shop and learn about money</span><small><span class="lk">Privacy</span></small></a><a class="app" href="twig-tweet/" style="--c:#2E8B57"><img src="twig-tweet/icon.png" alt=""><b>Twig &amp; Tweet</b><span>First words in English and a second language</span><small><span class="lk">Privacy</span></small></a><a class="app" href="little-thinkers/" style="--c:#E0533D"><img src="little-thinkers/icon.png" alt=""><b>Little Thinkers</b><span>480 learning activities that grow with your child</span><small><span class="lk">Privacy</span></small></a><a class="app" href="spark-lab/" style="--c:#7B61FF"><img src="spark-lab/icon.png" alt=""><b>Spark Lab</b><span>Science experiments and maths games with Sparky</span><small><span class="lk">Privacy</span></small></a></main>
-<footer>Contact: <a href="mailto:lovetotheworld.sam@gmail.com">lovetotheworld.sam@gmail.com</a></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning apps for children</title>
+    <style>
+      body {
+        margin: 0;
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background: #fff8ec;
+        color: #2b2a33;
+      }
+      header {
+        text-align: center;
+        padding: 32px 16px 8px;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 14px;
+      }
+      .app {
+        display: grid;
+        grid-template-columns: 72px 1fr;
+        grid-template-rows: auto auto auto;
+        column-gap: 12px;
+        padding: 14px;
+        border-radius: 18px;
+        background: #fff;
+        text-decoration: none;
+        color: inherit;
+        border-bottom: 5px solid var(--c);
+      }
+      .app img {
+        grid-row: span 3;
+        width: 72px;
+        height: 72px;
+        border-radius: 16px;
+      }
+      .app b {
+        font-size: 18px;
+      }
+      .app span {
+        font-size: 14px;
+        opacity: 0.8;
+      }
+      .app small {
+        color: var(--c);
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        padding: 24px;
+        font-size: 14px;
+        opacity: 0.8;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #17171d;
+          color: #eee;
+        }
+        .app {
+          background: #22222b;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Learning apps for children</h1>
+      <p>Offline, no ads, no data collected. Ages 3 to 12.</p>
+    </header>
+    <main>
+      <a class="app" href="maze-quest/" style="--c: #2e7d4f"
+        ><img src="maze-quest/icon.png" alt="" /><b>Maze Quest</b
+        ><span>Mazes and brain games on a treasure map</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="draw-along/" style="--c: #e2557a"
+        ><img src="draw-along/icon.png" alt="" /><b>Draw Along</b
+        ><span>Learn to draw, one easy step at a time</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="tiny-hands/" style="--c: #13a89a"
+        ><img src="tiny-hands/icon.png" alt="" /><b>Tiny Hands</b
+        ><span>Pop, paint and play: sensory games for little hands</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="tick-tock/" style="--c: #3d6ae0"
+        ><img src="tick-tock/icon.png" alt="" /><b>Tick Tock</b
+        ><span>Telling the time, made easy</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="tally-trek/" style="--c: #e2611b"
+        ><img src="tally-trek/icon.png" alt="" /><b>Tally Trek</b
+        ><span>A maths adventure across the savanna</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="coin-corner/" style="--c: #d9363e"
+        ><img src="coin-corner/icon.png" alt="" /><b>Coin Corner</b
+        ><span>Run your own shop and learn about money</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="twig-tweet/" style="--c: #2e8b57"
+        ><img src="twig-tweet/icon.png" alt="" /><b>Twig &amp; Tweet</b
+        ><span>First words in English and a second language</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="little-thinkers/" style="--c: #e0533d"
+        ><img src="little-thinkers/icon.png" alt="" /><b>Little Thinkers</b
+        ><span>480 learning activities that grow with your child</span
+        ><small><span class="lk">Privacy</span></small></a
+      ><a class="app" href="spark-lab/" style="--c: #7b61ff"
+        ><img src="spark-lab/icon.png" alt="" /><b>Spark Lab</b
+        ><span>Science experiments and maths games with Sparky</span
+        ><small><span class="lk">Privacy</span></small></a
+      >
+    </main>
+    <footer>
+      Contact:
+      <a href="mailto:lovetotheworld.sam@gmail.com"
+        >lovetotheworld.sam@gmail.com</a
+      >
+    </footer>
+  </body>
+</html>
